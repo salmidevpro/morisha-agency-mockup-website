@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulk Procurement Quote Request | Morisha Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Global Top Utility Header Info Layer -->
+    <div class="utility-bar">
+        <div class="container utility-container">
+            <div class="utility-left">
+                <span><i class="fa-solid fa-phone"></i> Regional Desk: +254 7XX XXX XXX</span>
+                <span><i class="fa-solid fa-envelope"></i> supply@morisha.com</span>
+            </div>
+            <div class="utility-right">
+                <span><i class="fa-solid fa-earth-africa"></i> Serving Hubs: Kenya • Tanzania • Uganda</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Corporate Header & Interactive Mega Menu -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">MORISHA<span>AGENCY</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation"><i class="fa-solid fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item has-mega">
+                    <a href="products.html" class="nav-link">Products & Services <i class="fa-solid fa-chevron-down" style="font-size:0.75rem; margin-left:4px;"></i></a>
+                    <div class="mega-menu">
+                        <div class="container mega-grid">
+                            <div class="mega-col">
+                                <h4>Workwear Uniforms</h4>
+                                <ul>
+                                    <li><a href="workwear.html">Mechanic & Technician Uniforms</a></li>
+                                    <li><a href="workwear.html">Welder & Electrician Uniforms</a></li>
+                                    <li><a href="workwear.html">Corporate Wear & Executive Attire</a></li>
+                                    <li><a href="workwear.html">Heavy-Duty Overalls & Overcoats</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Safety Wear & PPE</h4>
+                                <ul>
+                                    <li><a href="safety-ppe.html">High-Visibility Reflective Jackets</a></li>
+                                    <li><a href="safety-ppe.html">Industrial Safety Helmets</a></li>
+                                    <li><a href="safety-ppe.html">Steel-Toe Safety Shoes</a></li>
+                                    <li><a href="safety-ppe.html">Heavy-Duty Gumboots</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>Branding Services</h4>
+                                <ul>
+                                    <li><a href="branding.html">Custom Workwear Manufacturing</a></li>
+                                    <li><a href="branding.html">Industrial Apparel Embroidery</a></li>
+                                    <li><a href="branding.html">Precision Logo Printing</a></li>
+                                    <li><a href="branding.html">Bulk T-Shirt Branding</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item" style="margin-left: 1rem;"><a href="quote.html" class="btn btn-primary" style="color:var(--white); background-color: var(--accent-hover);">Request a Quote</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Multi-Step B2B Procurement Wizard -->
+    <main class="section-padding" style="background-color: var(--bg-light); min-height: 80vh;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2>B2B Procurement Request Framework</h2>
+                <p style="max-width: 600px; margin: 0 auto;">Provide your corporate profile and volume specifications below. Our regional operations desk will compile an official commercial estimate within 24 business hours.</p>
+            </div>
+
+            <div class="quote-box">
+                <!-- Form Progress Tracker Tracker -->
+                <div class="form-progress" id="quoteProgress">
+                    <div class="progress-step active" data-step="1">1</div>
+                    <div class="progress-step" data-step="2">2</div>
+                    <div class="progress-step" data-step="3">3</div>
+                </div>
+
+                <form id="procurementForm" action="#" method="POST">
+                    <!-- Step 1: Corporate Profile -->
+                    <div class="form-step active" data-step="1">
+                        <h3 style="color: var(--primary); margin-bottom: 1.5rem; font-size: 1.25rem;">Step 1: Corporate Profile Setup</h3>
+                        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="companyName">Registered Company Name *</label>
+                                <input type="text" id="companyName" class="form-control" required placeholder="e.g., East Africa Logistics Ltd">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="contactName">Procurement Officer Name *</label>
+                                <input type="text" id="contactName" class="form-control" required placeholder="e.g., John Doe">
+                            </div>
+                        </div>
+                        <div class="grid-2" style="gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="corporateEmail">Official Corporate Email *</label>
+                                <input type="email" id="corporateEmail" class="form-control" required placeholder="e.g., procurement@company.com">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="phoneNumber">Direct Phone Line *</label>
+                                <input type="tel" id="phoneNumber" class="form-control" required placeholder="e.g., +254 7XX XXX XXX">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="regionalHub">Primary Operational Delivery Hub *</label>
+                            <select id="regionalHub" class="form-control" required>
+                                <option value="" disabled selected>Select regional operations hub...</option>
+                                <option value="kenya">Kenya Hub (Nairobi Logistics Center)</option>
+                                <option value="tanzania">Tanzania Desk (Dar es Salaam Hub)</option>
+                                <option value="uganda">Uganda Logistics (Kampala Grid Depot)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Line Selections -->
+                    <div class="form-step" data-step="2">
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem; font-size: 1.25rem;">Step 2: Required Supply Lines</h3>
+                        <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Select all asset segments applicable to your current deployment cycle.</p>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="font-size: 0.95rem; color: var(--primary); margin-bottom: 0.75rem;">Workwear & Uniform Frameworks</h4>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="mechanic"> Mechanic / Tech Uniforms</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="welder"> Flame-Retardant Welder Suits</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="electrician"> Anti-Static Electrician Wear</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="corporate"> Corporate Executive Attire</label>
+                            </div>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="font-size: 0.95rem; color: var(--primary); margin-bottom: 0.75rem;">Safety Wear & PPE Components</h4>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="reflector"> Prismatic Reflector Jackets</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="helmets"> CE EN 397 Safety Helmets</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="footwear"> Steel-Toe Footwear Sets</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="gumboots"> Industrial PVC Gumboots</label>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 style="font-size: 0.95rem; color: var(--primary); margin-bottom: 0.75rem;">Fleet Brand Customisation</h4>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="embroidery"> High-Density Logo Embroidery</label>
+                                <label class="checkbox-label"><input type="checkbox" name="supplyLines" value="printing"> Precision Chemical Printing</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Volume Configuration -->
+                    <div class="form-step" data-step="3">
+                        <h3 style="color: var(--primary); margin-bottom: 1.5rem; font-size: 1.25rem;">Step 3: Quantity & Technical Matrix</h3>
+                        <div class="form-group">
+                            <label for="estimatedVolume">Target Batch Allocation Volume (Total Pieces) *</label>
+                            <select id="estimatedVolume" class="form-control" required>
+                                <option value="" disabled selected>Select required batch metrics...</option>
+                                <option value="tier1">50 – 200 Units (Minimum Procurement Run)</option>
+                                <option value="tier2">201 – 500 Units</option>
+                                <option value="tier3">501 – 1,000 Units</option>
+                                <option value="tier4">1,000+ Units (Institutional Contract Pipeline)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="technicalNotes">Technical Specifications & Sizing Requirements</label>
+                            <textarea id="technicalNotes" class="form-control" placeholder="Specify fabric weight breakdowns (e.g., 100% Cotton vs. Poly-Cotton mix), sizing distribution profiles, color codes, or mandatory certification requirements..."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Form Navigation Control Control -->
+                    <div class="form-navigation">
+                        <button type="button" class="btn" id="prevBtn" style="background-color: var(--border-color); color: var(--text-dark); display: none;">Previous Step</button>
+                        <div style="margin-left: auto;">
+                            <button type="button" class="btn btn-primary" id="nextBtn">Next Step</button>
+                            <button type="submit" class="btn btn-primary" id="submitBtn" style="display: none; background-color: var(--accent-hover);">Submit Procurement Request</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Enterprise Structural Footer Layout -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>MORISHA AGENCY</h3>
+                <p>A leading East African contractor and institutional supplier of specialized protective clothing, field workwear lines, and custom corporate identification branding.</p>
+                <p style="font-size:0.8rem; opacity:0.6;"><i class="fa-solid fa-certificate"></i> Certified Regional Textile Integrity Standard Adherent.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Workwear Divisions</h4>
+                <ul>
+                    <li><a href="workwear.html">Mechanic Uniforms</a></li>
+                    <li><a href="workwear.html">Welder Protection Garments</a></li>
+                    <li><a href="workwear.html">Electrician Specialty Kits</a></li>
+                    <li><a href="workwear.html">Corporate Executive Wear</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Safety & PPE Supply</h4>
+                <ul>
+                    <li><a href="safety-ppe.html">Industrial Helmets</a></li>
+                    <li><a href="safety-ppe.html">Reflector Jackets Wholesale</a></li>
+                    <li><a href="safety-ppe.html">Steel-Toe Safety Footwear</a></li>
+                    <li><a href="safety-ppe.html">Heavy Chemical Gumboots</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Operational Desks</h4>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-location-dot"></i> <span>Industrial Area Hub, Logistics Road, Block M, Nairobi, Kenya.</span></li>
+                    <li><i class="fa-solid fa-phone"></i> <span>+254 7XX XXX XXX</span></li>
+                    <li><i class="fa-solid fa-envelope"></i> <span>supply@morisha.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <div>Copyright &copy; 2026 Morisha Agency. All Rights Reserved. Engineered for Industry.</div>
+            <div><a href="#" style="margin-right:1rem;">Terms of Supply</a> <a href="#">Privacy Protection Policy</a></div>
+        </div>
+    </footer>
+
+    <!-- Fixed Communication Anchors -->
+    <div class="sticky-utilities">
+        <a href="tel:+2547XXXXXXXX" class="sticky-btn btn-phone-mobile" aria-label="Call Procurement Representative"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/2547XXXXXXXX?text=Hello%20Morisha%20Agency%20Supply%20Team%2C%20we%20would%20like%20to%20request%20a%20bulk%20uniform%20and%20PPE%20pricing%20catalog%20for%20our%20company." target="_blank" class="sticky-btn btn-whatsapp" aria-label="Connect with WhatsApp Support Desk"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
